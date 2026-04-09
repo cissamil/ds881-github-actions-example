@@ -1,7 +1,7 @@
 name: impede a quebra de código na main, validando os testes automatizados na abertura de um PR.
 
 on:
-  push:
+  pull_request:
     branches: ["main"]
 
 jobs:
