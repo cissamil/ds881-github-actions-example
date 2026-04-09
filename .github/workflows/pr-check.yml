@@ -8,7 +8,7 @@ jobs:
   build-and-test:
     runs-on: ubuntu-latest
 
-  steps:
+    steps:
       - name: Configurar ambiente Python
         uses: actions/setup-python@v5
         with:
